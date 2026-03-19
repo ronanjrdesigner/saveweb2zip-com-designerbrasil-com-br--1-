@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <!-- Google tag (gtag.js) -->
+  <script async="" src="https://www.clarity.ms/tag/vy9qgrozft"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-7R8T9YV33J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-7R8T9YV33J');
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "vy9qgrozft");
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Principal -->
+  <title>Loja de Templates | Ferramentas Gratuitas para Designers</title>
+  <meta name="description" content="A maior plataforma gratuita de recursos para designers brasileiros. Fontes, ícones SVG, remoção de fundo por IA, mockups e QR Code.">
+  <meta name="keywords" content="Loja de Templates, remover fundo, compressor de imagem, conversor de formato, fontes gratuitas, ícones svg, mockups grátis, ferramentas design, recursos designer">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Loja de Templates">
+  <meta name="language" content="Portuguese">
+  <link rel="canonical" href="https://www.designerbrasil.com.br/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.designerbrasil.com.br/">
+  <meta property="og:title" content="Loja de Templates | Ferramentas Gratuitas para Designers">
+  <meta property="og:description" content="Fontes, ícones, remoção de fundo, mockups e QR Code. Tudo grátis para designers brasileiros.">
+  <meta property="og:image" content="https://i0.wp.com/lojadetemplates.com/wp-content/uploads/2024/09/LOGO-LOJA-2-scaled.png?resize=1024%2C261&ssl=1">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Loja de Templates">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Loja de Templates | Ferramentas Gratuitas para Designers">
+  <meta name="twitter:description" content="Fontes, ícones, remoção de fundo, mockups e QR Code. Tudo grátis.">
+  <meta name="twitter:image" content="https://www.designerbrasil.com.br/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/fav.png">
+  <link rel="apple-touch-icon" href="images/fav.png">
+
+  <!-- Performance: preconnect para domínios externos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --font-sans: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --default-font-family: var(--font-sans);
+    }
+
+    html, body, button, input, select, textarea {
+      font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+    }
+
+    .brand-logo-img {
+      display: block;
+      width: auto;
+      max-width: min(280px, 42vw);
+      height: 38px;
+      object-fit: contain;
+    }
+
+    @media (max-width: 640px) {
+      .brand-logo-img {
+        max-width: 180px;
+        height: 30px;
+      }
+    }
+  </style>
+  <script type="module" crossorigin="" src="js/index-DDNFGz0I.js"></script>
+  <link rel="stylesheet" crossorigin="" href="css/index-QiVxGBHr.css">
+</head>
+<body>
+  <div id="root"></div>
+  <script>
+    (function () {
+      const logoUrl = "https://i0.wp.com/lojadetemplates.com/wp-content/uploads/2024/09/LOGO-LOJA-2-scaled.png?resize=1024%2C261&ssl=1";
+
+      function candidateScore(el) {
+        const rect = el.getBoundingClientRect();
+        let score = 0;
+        if (rect.top < 180) score += 3;
+        if (rect.left < 260) score += 2;
+        if (el.closest("header")) score += 4;
+        if (el.closest("nav")) score += 2;
+        if ((el.textContent || "").trim().length <= 40) score += 1;
+        return score;
+      }
+
+      function applyLogo() {
+        const anchors = Array.from(document.querySelectorAll('a[href="/"], a[href="./"], a[href="index.html"]'));
+        const target = anchors
+          .filter((el) => !el.dataset.logoReplaced && !el.querySelector("img"))
+          .sort((a, b) => candidateScore(b) - candidateScore(a))[0];
+
+        if (!target || candidateScore(target) < 4) return false;
+
+        target.dataset.logoReplaced = "true";
+        target.setAttribute("aria-label", "Home");
+        target.textContent = "";
+
+        const img = document.createElement("img");
+        img.src = logoUrl;
+        img.alt = "Logo";
+        img.className = "brand-logo-img";
+        img.referrerPolicy = "no-referrer";
+        target.appendChild(img);
+
+        return true;
+      }
+
+      function cleanHero() {
+        const main = document.querySelector("main");
+        if (!main) return false;
+
+        const heroTitle = main.querySelector("h1");
+        if (!heroTitle) return false;
+
+        heroTitle.textContent = "Loja de Templates";
+
+        const heroCopy = Array.from(main.querySelectorAll("p")).find((el) => {
+          const text = (el.textContent || "").trim();
+          return text.includes("Ferramentas online") || text.includes("Sem pagar nada.");
+        });
+
+        if (heroCopy) {
+          heroCopy.remove();
+        }
+
+        return true;
+      }
+
+      const observer = new MutationObserver(() => {
+        const logoReady = applyLogo();
+        const heroReady = cleanHero();
+        if (logoReady && heroReady) observer.disconnect();
+      });
+
+      observer.observe(document.documentElement, { childList: true, subtree: true });
+      window.addEventListener("load", () => {
+        applyLogo();
+        cleanHero();
+      }, { once: true });
+      setTimeout(() => {
+        applyLogo();
+        cleanHero();
+      }, 300);
+      setTimeout(() => {
+        applyLogo();
+        cleanHero();
+      }, 1200);
+    })();
+  </script>
+</body></html>
+
